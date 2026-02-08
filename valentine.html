@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Untuk Kamu, Selamanya</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --maroon: #7a1f2b;
+      --pink: #f6c1cc;
+      --cream: #fff6ec;
+      --soft: #fdebed;
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, var(--cream), var(--soft));
+      font-family: 'Inter', sans-serif;
+      color: #4a2c2a;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 80px 10%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    h1, h2 {
+      font-family: 'Playfair Display', serif;
+      color: var(--maroon);
+    }
+
+    h1 {
+      font-size: 3rem;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      max-width: 700px;
+    }
+
+    .center {
+      align-items: center;
+      text-align: center;
+    }
+
+    .fade {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 1s ease;
+    }
+
+    .fade.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      margin-top: 30px;
+    }
+
+    .moments li {
+      margin-bottom: 12px;
+    }
+
+    .secret-btn {
+      margin-top: 40px;
+      padding: 14px 30px;
+      border-radius: 50px;
+      border: none;
+      background: var(--maroon);
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .secret-btn:hover {
+      background: #5e1620;
+      transform: scale(1.05);
+    }
+
+    #surprise {
+      display: none;
+    }
+
+    footer {
+      padding: 40px;
+      text-align: center;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+
+<!-- OPENING -->
+<section class="center">
+  <h1 class="fade">Halo Sayanggku, Iya kamu Sayangg.</h1>
+  <p class="fade">
+    Ada satu tempat kecil yang aku buat pelan-pelan.  
+    Isinya sederhana.  
+    Kalau kamu siap sayangg, yuk masuk sayangg 🤍
+  </p>
+</section>
+
+<!-- STORY -->
+<section>
+  <h2 class="fade">Pertama Tama Aku Mau minta Maaf Sayangg</h2>
+  <div class="card fade">
+    <p>
+      Aku minta maaf sayangg sebesar besar nya atas semua yang terjadi ke kamu sayangg   
+      gatau aku harus gimana lagi ke kamu sayangg biar minta maaf aku diterima dengan baik ke kamu sayanggku
+      <br><br>
+      MINTAA MAAF SAYANGGKU YAHH SAYANGGKU MINTA MAAFIN AKU SAYANGG 
+      semoga secepatnya kamu bisa baikan lagi sama aku sayangg ya baikan seperti dulu dulu sayanggg,walaupun sakit banget sayanggku mauu ga maafin aku sayangg
+      <br><br>
+      💖💖💖💖💖💖💖💖💖💖💖💖💖💖💖💖,
+      SAYANGGKU MAU GA MAAFIN AKU SAYANGGKU ATAU GIMANA CARANYA KAMU BISA MAAFIN AKU SAYANGG.
+    </p>
+  </div>
+</section>
+
+<!-- MOMENTS -->
+<section>
+  <h2 class="fade">Hal-Hal Kecil Ternyata Penting bagi aku</h2>
+  <div class="card fade">
+    <ul class="moments">
+       Banyak sebenarnya hal kecil penting bagi aku sayangg
+       </p>
+      <li>Perhatian tanpa diminta sayangg</li>
+      <li>Dichat “udah makan sayangg? yang kelihatannya sepele</li>
+      <li>Sentuhan kecil kaya pegangan tangan ,banyak lah sayanggku</li>
+      <li>Kata sederhana kaya "hati hati dijalan sayangg yaa" </li>
+    </ul>
+    <p>
+      Hal-hal kecil ini yang entah kenapa paling sering aku rindukan.
+    </p>
+  </div>
+</section>
+
+<!-- SECRET LIKES -->
+<section>
+  <h2 class="fade">Yang Aku suka Ke Kamu</h2>
+  <div class="card fade">
+    <p>
+        <p></p>Aku suka cara kamu ngetreat aku kalo lagi capek
+      <p></p>Aku juga suka cara kammu jadi diri sendiri, bahkan saat lagi capek sayangg
+      </p> Aku suka kenyataan bahwa kamu tetap di sini meski semuanya nggak selalu mudah. Kamu tetap bertahan, tetap peduli dan itu membuatku merasa dihargai dan aman.
+    </p>
+  </div>
+
+  <button class="secret-btn fade" onclick="openSurprise()">
+    Jangan klik kalau belum siap 💌
+  </button>
+</section>
+
+<!-- SURPRISE -->
+<section id="surprise" class="center">
+  <h2>SURPRISE SAYANGGKU CINTAKU CANTIKKU</h2>
+  <div class="card">
+    <p>
+      Terima kasih sudah hadir di hidupku sayanggku yah.  
+      Terima kasih sudah memilih bertahan, belajar, dan tumbuh bareng walaupun banyak sakitnya sayangg☹️.
+      <br><br>
+      Ini suprise aku sayangg ke kamu walaupun ga ngasih apa apa sayangg ku.  
+      .
+      <br><br>
+      Selamat Hari Valentine.  
+      MAAF SAYANGG YAA SURPRISENYA AALITAN SAYANGG YAA TAPI CINTAKU AKU KE KAMU BUKAN AALITAN SAYANGG💖 🤍
+    </p>
+  </div>
+</section>
+
+<footer>
+  Dibuat dengan hati, khusus untuk satu orang yang tersayangg.
+</footer>
+
+<script>
+  const faders = document.querySelectorAll('.fade');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.2 });
+
+  faders.forEach(fade => observer.observe(fade));
+
+  function openSurprise() {
+    document.getElementById('surprise').style.display = 'flex';
+    document.getElementById('surprise').scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
